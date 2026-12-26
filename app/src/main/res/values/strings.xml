@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">ShriChatbot</string>
+    <string name="welcome_message">Welcome to ShriChatbot! Ask any question to get offline answers from a 1,000+ response knowledge base.</string>
+    <string name="type_a_question">Type a question...</string>
+    <string name="send">Send</string>
+</resources>
